@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>碎碎念隐私政策</title>
+  <style>
+    :root {
+      --bg: #f7f2ea;
+      --paper: #fffdf9;
+      --ink: #1f1b16;
+      --muted: #5c544a;
+      --line: rgba(31, 27, 22, 0.12);
+      --accent: #c95c2b;
+      --accent-2: #2a7a78;
+      --shadow: 0 22px 60px rgba(44, 30, 18, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(180deg, rgba(201, 92, 43, 0.10), transparent 22%),
+        linear-gradient(180deg, #fbf7f0 0%, var(--bg) 100%);
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 32px 32px 26px;
+      background:
+        radial-gradient(circle at top right, rgba(42, 122, 120, 0.16), transparent 32%),
+        radial-gradient(circle at top left, rgba(201, 92, 43, 0.16), transparent 28%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero a {
+      color: var(--accent-2);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 16px 0 10px;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.02;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      max-width: 60ch;
+    }
+
+    .content {
+      padding: 28px 32px 32px;
+    }
+
+    section + section {
+      margin-top: 26px;
+      padding-top: 26px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.94em;
+      background: rgba(31, 27, 22, 0.05);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="sheet">
+      <header class="hero">
+        <a href="./index.html">返回公开文档首页</a>
+        <h1>碎碎念隐私政策</h1>
+        <p class="meta">生效日期：2026-05-18。碎碎念是一个本地优先的个人记忆与日程整理工具。默认情况下，你的录音、文字记录、截图 OCR 结果、日报、反馈和 AI 处理结果保存在你自己选择的 Vault 文件夹中，并由你自己的 iCloud Drive 在设备之间同步。</p>
+      </header>
+
+      <div class="content">
+        <section>
+          <h2>我们处理的数据</h2>
+          <ul>
+            <li>录音和转写文本：用于语音快记、转写、摘要和时间流展示。</li>
+            <li>文字、图片和分享内容：用于快记、截图 OCR、Share Extension 和剪贴板工作台。</li>
+            <li>日历和提醒事项：用于关联日程、生成待办、写入系统 Calendar / Reminders。</li>
+            <li>HealthKit 数据：仅在你打开健康相关功能并授权后读取，用于生成健康摘要。</li>
+            <li>Apple ID 登录资料：登录是可选的。碎碎念只保存 Apple 提供的稳定用户标识、显示名和邮箱，用于未来跨设备偏好同步。</li>
+            <li>AI 服务配置：如果你填写 OpenAI-compatible API key、Cloudflare Worker URL 或 bearer token，这些配置会保存在本机 Keychain。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>数据如何流转</h2>
+          <p>碎碎念默认本地处理。Vault 内容保存在你选择的文件夹里，跨设备同步由 iCloud Drive 完成。</p>
+          <p>当你启用云端 AI 或远程 planner 时，App 只会发送当次任务所需的最小上下文到你配置的 OpenAI-compatible endpoint 或 Cloudflare Worker。碎碎念不会把整个 Vault 上传到作者服务器。</p>
+        </section>
+
+        <section>
+          <h2>我们不会做什么</h2>
+          <ul>
+            <li>不收集匿名遥测或广告追踪数据。</li>
+            <li>不把你的 Vault 全量上传到作者服务器。</li>
+            <li>不在你不知情的情况下调用第三方 AI 服务。</li>
+            <li>不自动读取或发送微信消息。微信相关内容只处理你主动复制、分享或导入的文本或图片。</li>
+            <li>不出售个人数据。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>账号与删除</h2>
+          <p>Apple ID 登录是可选的，不登录也可以使用核心功能。</p>
+          <p>你可以在 App 内进入 <code>设置 → 账号</code>：</p>
+          <ul>
+            <li>退出登录：清除本机 Keychain 会话。</li>
+            <li>删除账号资料：清除碎碎念保存的 Apple ID 会话，并移除 iCloud K-V Store 中用于跨设备显示的姓名或邮箱缓存。</li>
+          </ul>
+          <p>账号资料删除不会删除你的 Vault、录音、笔记、日历、提醒事项或 HealthKit 数据。这些数据由你保存在自己的设备、iCloud Drive 或 Apple 系统数据库中，可通过文件 App、Finder、Calendar、Reminders 或 Health App 自行管理和删除。</p>
+        </section>
+
+        <section>
+          <h2>数据导出</h2>
+          <p>Vault 是普通文件夹。你可以随时在 iOS 文件 App、macOS Finder 或 iCloud Drive 中复制、备份、移动或删除。</p>
+        </section>
+
+        <section>
+          <h2>第三方服务</h2>
+          <p>如果你填写第三方 AI endpoint 或 API key，相关请求会发送给你选择的服务商。第三方服务如何处理数据，以对应服务商的隐私政策为准。</p>
+        </section>
+
+        <section>
+          <h2>联系与反馈</h2>
+          <p>TestFlight 阶段请优先使用 TestFlight 的 <code>Send Beta Feedback</code> 发送反馈。公开上架前，请将本页面托管到可公开访问的 URL，并在 App Store Connect 中填写同一站点的支持联系方式。</p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

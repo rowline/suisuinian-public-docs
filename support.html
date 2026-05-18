@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>碎碎念支持与反馈</title>
+  <style>
+    :root {
+      --bg: #eef5f2;
+      --paper: #fbfffd;
+      --ink: #18211e;
+      --muted: #56655f;
+      --line: rgba(24, 33, 30, 0.12);
+      --accent: #2a7a78;
+      --accent-2: #c95c2b;
+      --shadow: 0 22px 60px rgba(24, 33, 30, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(180deg, rgba(42, 122, 120, 0.12), transparent 24%),
+        linear-gradient(180deg, #f8fcfb 0%, var(--bg) 100%);
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 32px;
+      background:
+        radial-gradient(circle at top left, rgba(42, 122, 120, 0.16), transparent 30%),
+        radial-gradient(circle at top right, rgba(201, 92, 43, 0.14), transparent 26%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 16px 0 10px;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.02;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .content {
+      padding: 28px 32px 32px;
+    }
+
+    section + section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.94em;
+      background: rgba(24, 33, 30, 0.05);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="sheet">
+      <header class="hero">
+        <a href="./index.html">返回公开文档首页</a>
+        <h1>碎碎念支持与反馈</h1>
+        <p>这个页面可以直接作为 App Store Connect 的 Support URL。TestFlight 阶段建议把所有问题都先收敛到内置反馈，这样截图、设备信息和崩溃日志会一起进后台。</p>
+      </header>
+
+      <div class="content">
+        <section>
+          <h2>首选反馈方式</h2>
+          <p>请优先使用 TestFlight 的 <code>Send Beta Feedback</code>。这是当前阶段最快、最完整的反馈方式。</p>
+        </section>
+
+        <section>
+          <h2>反馈时请尽量带上这些信息</h2>
+          <ul>
+            <li>你做了什么操作。</li>
+            <li>你原本预期会发生什么。</li>
+            <li>实际发生了什么。</li>
+            <li>问题发生在 iPhone、Mac、Watch 中的哪一端。</li>
+            <li>如果和同步有关，补一句当时 Mac 是否在线、iCloud 是否正常。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>常见说明</h2>
+          <ul>
+            <li>Apple ID 登录是可选的，不登录也可以测试核心 capture、浏览和本地同步流程。</li>
+            <li>AI 摘要、标题和日报依赖你自己配置的 OpenAI-compatible endpoint 或 Cloudflare Worker。</li>
+            <li>Vault 内容保存在你自己选择的文件夹中，跨设备同步由你自己的 iCloud Drive 完成。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>隐私政策</h2>
+          <p>隐私政策页面见 <a href="./privacy-policy.html">这里</a>。</p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
